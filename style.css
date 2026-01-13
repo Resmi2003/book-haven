@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #D0B29C;
+    padding: 10px 40px;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: black;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+/* WELCOME SECTION */
+.welcome {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.welcome h1 {
+    font-size: 28px;
+    color: #2d2d2d;
+}
+
+.welcome p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #555;
+}
+
+.welcome button {
+    background-color: #C1731A;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* COLLECTION */
+.collection {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.collection h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #7D4016;
+}
+
+.frames {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+/* DESKTOP DEFAULT (4 PER ROW) */
+.frame {
+    width: 150px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.frame img {
+    width: 150px;
+    height: 100px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.frame p {
+    font-size: 16px;
+    color: #333;
+}
+
+/* ABOUT */
+.about {
+    text-align: center;
+    margin: 50px auto;
+    width: 80%;
+}
+
+.about h2 {
+    color: #7D4016;
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.6;
+    font-size: 15px;
+    color: #333;
+}
+
+/* FOOTER */
+footer {
+    background-color: #B8916E;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+/*  RESPONSIVE  */
+
+/* TABLET (2 CARDS PER ROW) */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .menu a {
+        margin: 0 10px;
+        font-size: 14px;
+    }
+
+    .welcome h1 {
+        font-size: 22px;
+    }
+
+    .welcome p {
+        font-size: 14px;
+    }
+
+    .about {
+        width: 90%;
+    }
+
+    .frame {
+        width: 31.6%;   /* 2 PER ROW */
+    }
+}
+
+/* MOBILE (1 CARD PER ROW) */
+@media (max-width: 480px) {
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .frame {
+        width: 100%;   /* 1 PER ROW */
+    }
+
+    .frame img {
+        width: 100%;
+        height: auto;
+    }
+
+    footer p {
+        font-size: 13px;
+    }
+}
